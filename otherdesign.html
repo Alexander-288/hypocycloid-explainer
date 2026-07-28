@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- KaTeX dla matematyki -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.css" integrity="sha384-zh0CIslj+VczCZtlzBcjt5ppRcsAmDnRem7ESsYwWwg3m/OaJ2l4x7YBZl9Kxxib" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.js" integrity="sha384-Rma6DA2IPUwhNxmrB/7S3Tno0YY7sFu9WSYMCuulLhIqYSGZ2gKCJWIqhBWqMQfh" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/contrib/auto-render.min.js" integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" crossorigin="anonymous" onload="renderMathInElement(document.body);"></script>
+    
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/themes/prism.min.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.js"></script>
+    <script src="https://openprocessing.org/openprocessing_sketch.js"></script>
+
+    <title>Szablon strony</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>HIPOCYKLOIDA</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#strona główna">strona główna</a></li>
+            <li><a href="#arkusz kalkulacyjny">arkusz kalkulacyjny</a></li>
+            <li><a href="#p5.js">p5.js</a></li>
+            <li><a href="#geogebra">geogebra</a></li>
+            <li><a href="#film">film</a></li>
+            <li><a href="#python">python</a></li>
+        </ul>
+    </nav>
+
+    <div class="carousel">
+        <div class="slider">
+            <div class="slides">
+                <div class="slide">
+                    <img src="zdjecie1.png" alt="zdjecie1" class="carousel-image" id="zdjecie1">
+                </div>
+                <div class="slide">
+                    <img src="zdjecie2.png" alt="zdjecie2" class="carousel-image" id="zdjecie2">
+                </div>
+                <div class="slide">
+                    <img src="zdjecie3.png" alt="zdjecie3" class="carousel-image" id="zdjecie3">
+                </div>
+            </div>
+            
+            <!-- Strzałki nawigacyjne -->
+            <span class="prev">&#10094;</span> 
+            <span class="next">&#10095;</span> 
+        </div>
+    </div>
+
+    <main>
+        <section id="strona główna" class="right">
+            <div class="text-box">
+                <h2>Hipocykloida</h2>
+                <p>Hipocykloida to krzywa płaska, którą tworzy punku na obwodzie mniejszego okręgu toczącego się bez poślizgu wewnątrz większego okręgu.</p>
+                <p>
+
+                    \[
+                    \begin{cases}
+                    x(t) = (R - r) \cos t + r \cos \left( \frac{R - r}{r} t \right) \\
+                    y(t) = (R - r) \sin t + r \sin \left( \frac{R - r}{r} t \right) \\
+                    \end{cases}
+                    \]
+
+                </p>
+                <p>gdzie  <i> t </i>  jest parametrem opisującym ruch punktu po krzywej</p>
+            </div>
+
+            <div id="arkusz kalkulacyjny" class="text-box">
+                <h2>Okrąg</h2>
+                <div class="spreadsheet-container">
+                    <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTMLSIhP29mh-EqrrWGz-pG9ayHVb1y41W_skQ1njNOTKbGZgWAGIS0fJukYNDNNazj9ArFEG2N7tu1/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"
+                        id="spreadsheet-frame">
+                    </iframe>
+                </div>
+            </div>
+            
+
+            <div id="p5.js" class="text-box">
+                <h2>Krzywe Lissajous</h2>
+                <p>
+                    \[
+                    \begin{cases}
+                    x(t) = cos(a t) \\
+                    y(t) = sin(b t) \\
+                    \end{cases}
+                    \]
+                </p>
+                <div id="p5-container"></div>
+                <script src="./mysketch.js"></script>
+                <script>
+                    new p5();  
+                </script>
+            </div>
+
+            <div id="geogebra" class="text-box">
+                <h2>Krzywa motylkowa</h2>
+                <p>
+                    <iframe src="https://www.geogebra.org/classic/eYsSFyqT?embed"
+                        width="100%" height="600"
+                        sandbox="allow-scripts allow-same-origin allow-popups"
+                        style="border: 1px solid #e4e4e4; border-radius: 4px; display: block; width: 100%; height: 600px;">
+                    </iframe>
+                </p>
+            </div>
+
+            <div id="film" class="text-box">
+                <h2>Spirograf</h2>
+                <video width="800" height="600" controls>
+                    <source src="film.mp4" type="video/mp4">
+                    Twoja przeglądarka nie obługuje tagu wideo.
+                </video>
+                <p>Inspiracja: <a href="https://inspiral-web.nathanfriend.com/">https://inspiral-web.nathanfriend.com/</a></p>
+            </div>
+
+            <div id="python" class="text-box">
+                <h2>Hiperkokoid</h2>
+                <img src="hiperkokoid.png" alt="Hiperkokoid"><br>
+                <pre class="line-numbers"><code class="language-python">
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Parametry
+R = 1  # promień większego okręgu
+r = 0.3  # promień mniejszego okręgu
+
+# Parametr t
+t = np.linspace(0, 4 * np.pi, 1000)
+
+# Wzory parametryczne hiperkokoidy
+x = (R - r) * np.cos(t) + r * np.cos((R - r) / r * t)
+y = (R - r) * np.sin(t) - r * np.sin((R - r) / r * t)
+
+# Rysowanie wykresu
+plt.figure(figsize=(6, 6))
+plt.plot(x, y, color='#daa520', label="Hiperkokoid")
+plt.xlabel("x")
+plt.ylabel("y")
+plt.axis("equal")
+plt.grid(True)
+plt.show()
+                </code></pre>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Copyright &copy; Gall Anonim
+    </footer>
+
+    <!-- Skrypt do karuzeli -->
+    <script>
+        const images = document.querySelectorAll('.carousel-image');
+        const slides = document.querySelector('.slides');
+        const prevButton = document.querySelector('.prev');
+        const nextButton = document.querySelector('.next');
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            if (index < 0) {
+                currentIndex = images.length - 1;
+            } else if (index >= images.length) {
+                currentIndex = 0;
+            } else {
+                currentIndex = index;
+            }
+            const offset = -currentIndex * 100; // Przesuwamy slajdy w lewo
+            slides.style.transform = `translateX(${offset}%)`;
+        }
+
+        prevButton.addEventListener('click', () => {
+            showSlide(currentIndex - 1);
+        });
+
+        nextButton.addEventListener('click', () => {
+            showSlide(currentIndex + 1);
+        });
+
+        // Ustawienie automatycznego przewijania co 3 sekundy
+        setInterval(() => {
+            showSlide(currentIndex + 1);
+        }, 3000);
+
+        // Pokaż pierwszy slajd
+        showSlide(currentIndex);
+    </script>
+
+
+</body>
+
+</html>

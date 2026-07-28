@@ -1,0 +1,81 @@
+﻿<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hipocykloidy - Kod Python</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Hipocykloidy</h1>
+  </header>
+
+  <div class="page-shell">
+    <aside class="sidebar">
+      <p class="sidebar-title">Menu</p>
+      <nav class="nav-links">
+        <a href="index.html">Strona główna</a>
+        <a href="czym-jest.html">Teoria</a>
+        <a href="interaktywnie.html">Materiały i aplety</a>
+        <a href="kod.html">Kod Python</a>
+        <a href="przyklady.html">Galeria i zastosowania</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <section class="hero">
+        <p class="eyebrow">Kod</p>
+        <h2>Pokolorowany kod Python</h2>
+        <p class="lead">
+          Poniżej znajduje się kod źródłowy w Pythonie rysujący hipocykloidę oraz wynik działania
+          tego kodu w postaci umieszczonego rysunku.
+        </p>
+      </section>
+
+      <section class="card code-toolbar">
+        <h2>Kod źródłowy</h2>
+        <p class="code-caption">Przykład generuje asteroidę, czyli hipocykloidę dla \(R=4r\).</p>
+        <pre><code><span class="code-key">import</span> <span class="code-name">numpy</span> <span class="code-key">as</span> <span class="code-name">np</span>
+<span class="code-key">import</span> <span class="code-name">matplotlib</span><span class="code-punc">.</span><span class="code-name">pyplot</span> <span class="code-key">as</span> <span class="code-name">plt</span>
+
+<span class="code-name">R</span> <span class="code-op">=</span> <span class="code-num">4.0</span>
+<span class="code-name">r</span> <span class="code-op">=</span> <span class="code-num">1.0</span>
+<span class="code-name">t</span> <span class="code-op">=</span> <span class="code-name">np</span><span class="code-punc">.</span><span class="code-fn">linspace</span><span class="code-punc">(</span><span class="code-num">0</span><span class="code-punc">,</span> <span class="code-num">2</span> <span class="code-op">*</span> <span class="code-name">np</span><span class="code-punc">.</span><span class="code-name">pi</span><span class="code-punc">,</span> <span class="code-num">1600</span><span class="code-punc">)</span>
+
+<span class="code-name">x</span> <span class="code-op">=</span> <span class="code-punc">(</span><span class="code-name">R</span> <span class="code-op">-</span> <span class="code-name">r</span><span class="code-punc">)</span> <span class="code-op">*</span> <span class="code-name">np</span><span class="code-punc">.</span><span class="code-fn">cos</span><span class="code-punc">(</span><span class="code-name">t</span><span class="code-punc">)</span> <span class="code-op">+</span> <span class="code-name">r</span> <span class="code-op">*</span> <span class="code-name">np</span><span class="code-punc">.</span><span class="code-fn">cos</span><span class="code-punc">(</span><span class="code-punc">(</span><span class="code-punc">(</span><span class="code-name">R</span> <span class="code-op">-</span> <span class="code-name">r</span><span class="code-punc">)</span> <span class="code-op">/</span> <span class="code-name">r</span><span class="code-punc">)</span> <span class="code-op">*</span> <span class="code-name">t</span><span class="code-punc">)</span>
+<span class="code-name">y</span> <span class="code-op">=</span> <span class="code-punc">(</span><span class="code-name">R</span> <span class="code-op">-</span> <span class="code-name">r</span><span class="code-punc">)</span> <span class="code-op">*</span> <span class="code-name">np</span><span class="code-punc">.</span><span class="code-fn">sin</span><span class="code-punc">(</span><span class="code-name">t</span><span class="code-punc">)</span> <span class="code-op">-</span> <span class="code-name">r</span> <span class="code-op">*</span> <span class="code-name">np</span><span class="code-punc">.</span><span class="code-fn">sin</span><span class="code-punc">(</span><span class="code-punc">(</span><span class="code-punc">(</span><span class="code-name">R</span> <span class="code-op">-</span> <span class="code-name">r</span><span class="code-punc">)</span> <span class="code-op">/</span> <span class="code-name">r</span><span class="code-punc">)</span> <span class="code-op">*</span> <span class="code-name">t</span><span class="code-punc">)</span>
+
+<span class="code-name">plt</span><span class="code-punc">.</span><span class="code-fn">figure</span><span class="code-punc">(</span><span class="code-attr">figsize</span><span class="code-op">=</span><span class="code-punc">(</span><span class="code-num">6</span><span class="code-punc">,</span> <span class="code-num">6</span><span class="code-punc">)</span><span class="code-punc">)</span>
+<span class="code-name">plt</span><span class="code-punc">.</span><span class="code-fn">plot</span><span class="code-punc">(</span><span class="code-name">x</span><span class="code-punc">,</span> <span class="code-name">y</span><span class="code-punc">,</span> <span class="code-attr">color</span><span class="code-op">=</span><span class="code-str">"#2563eb"</span><span class="code-punc">,</span> <span class="code-attr">linewidth</span><span class="code-op">=</span><span class="code-num">2</span><span class="code-punc">)</span>
+<span class="code-name">plt</span><span class="code-punc">.</span><span class="code-fn">axis</span><span class="code-punc">(</span><span class="code-str">"equal"</span><span class="code-punc">)</span>
+<span class="code-name">plt</span><span class="code-punc">.</span><span class="code-fn">grid</span><span class="code-punc">(</span><span class="code-bool">True</span><span class="code-punc">,</span> <span class="code-attr">alpha</span><span class="code-op">=</span><span class="code-num">0.25</span><span class="code-punc">)</span>
+<span class="code-name">plt</span><span class="code-punc">.</span><span class="code-fn">show</span><span class="code-punc">()</span></code></pre>
+      </section>
+
+      <section class="card grid-two">
+        <div>
+          <h2>Wynik kodu</h2>
+          <svg class="gallery-svg" viewBox="-170 -170 340 340" aria-label="Wynik kodu Pythona - astroida" data-hypocycloid-k="4" data-stroke-class="gallery-line"></svg>
+        </div>
+        <div class="note">
+          <h2>Związek z teorią</h2>
+          <p>
+            Kod realizuje dokładnie ten sam wzór parametryczny, który pojawia się w części teoretycznej.
+          </p>
+          $$P(t)=\big(x(t), y(t)\big)$$
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-box">Projekt edukacyjny stworzony przez Gall Anonim z AI</div>
+  </footer>
+</body>
+</html>
+

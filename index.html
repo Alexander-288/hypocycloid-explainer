@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hypocykloidy - Strona główna</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Hypocykloidy</h1>
+  </header>
+
+  <div class="page-shell">
+    <aside class="sidebar">
+      <p class="sidebar-title">Menu</p>
+      <nav class="nav-links">
+        <a href="index.html">Strona główna</a>
+        <a href="czym-jest.html">Teoria</a>
+        <a href="interaktywnie.html">Materiały i aplety</a>
+        <a href="kod.html">Kod Python</a>
+        <a href="przyklady.html">Galeria i zastosowania</a>
+      </nav>
+      <p class="sidebar-note">
+        W lewej kolumnie znajduje się menu podstron, a w prawej treści, materiały i przykłady.
+      </p>
+    </aside>
+
+    <main class="content">
+      <section class="hero">
+        <p class="eyebrow">Strona główna</p>
+        <h2>Hipocykloida</h2>
+        <p class="lead">
+          Hipocykloida to krzywa płaska tworzona przez punkt leżący na mniejszym okręgu,
+          który toczy się bez poślizgu wewnątrz większego okręgu. To jeden z najbardziej
+          klasycznych modeli geometrii ruchu tocznego.
+        </p>
+        <p class="formula">Podstawowy wzór parametryczny:</p>
+        $$\begin{aligned}
+        x(t)&=(R-r)\cos t+r\cos\left(\frac{R-r}{r}t\right),\\
+        y(t)&=(R-r)\sin t-r\sin\left(\frac{R-r}{r}t\right).
+        \end{aligned}$$
+        <div class="cta-row">
+          <a class="button primary" href="czym-jest.html">Przejdź do teorii</a>
+          <a class="button secondary" href="interaktywnie.html">Zobacz materiały</a>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <div class="metric"><strong>3:1</strong> deltoida</div>
+        <div class="metric"><strong>4:1</strong> astroida</div>
+        <div class="metric"><strong>\(n\)</strong> liczba ostrzy dla \(\frac{R}{r}=n\)</div>
+        <div class="metric"><strong>\(\mathbb{Q}\)</strong> zamknięcie krzywej</div>
+      </section>
+
+      <section class="card">
+        <p class="eyebrow">Najważniejsze fakty</p>
+        <h2>Co od razu widać w hypocyklidach</h2>
+        <div class="feature-grid">
+          <div class="panel">
+            <h3>Ruch toczny</h3>
+            <p>Tor punktu wynika bezpośrednio z toczenia bez poślizgu małego okręgu.</p>
+          </div>
+          <div class="panel">
+            <h3>Symetria</h3>
+            <p>Wiele przypadków ma wyraźną symetrię obrotową i bardzo regularny kształt.</p>
+          </div>
+          <div class="panel">
+            <h3>Zastosowania</h3>
+            <p>Hypocyklidy pojawiają się w grafice, mechanice i edukacji matematycznej.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card grid-two">
+        <div>
+          <p class="eyebrow">Szybki przewodnik</p>
+          <h2>Co znajdziesz na podstronach</h2>
+          <ul class="list-links">
+            <li><a href="czym-jest.html">Definicje, intuicje geometryczne i równania</a></li>
+            <li><a href="interaktywnie.html">Arkusz kalkulacyjny, OpenProcessing p5.js, aplet GeoGebry i film</a></li>
+            <li><a href="kod.html">Pokolorowany kod Pythona i wynik w postaci rysunku</a></li>
+            <li><a href="przyklady.html">Galeria 6 rysunków i zastosowania hypocyklid</a></li>
+          </ul>
+        </div>
+        <div class="note">
+          <h2>Klasyczny przypadek</h2>
+          <p>
+            Dla \(R=4r\) otrzymujemy asteroidę, dla której zachodzi równanie
+            $$x^{\frac{2}{3}}+y^{\frac{2}{3}}=a^{\frac{2}{3}}.$$
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-box">Projekt edukacyjny stworzony przez Gall Anonim z AI</div>
+  </footer>
+</body>
+</html>

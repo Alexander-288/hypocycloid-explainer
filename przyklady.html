@@ -1,0 +1,111 @@
+﻿<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hipocykloidy - Galeria i zastosowania</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Hipocykloidy</h1>
+  </header>
+
+  <div class="page-shell">
+    <aside class="sidebar">
+      <p class="sidebar-title">Menu</p>
+      <nav class="nav-links">
+        <a href="index.html">Strona główna</a>
+        <a href="czym-jest.html">Teoria</a>
+        <a href="interaktywnie.html">Materiały i aplety</a>
+        <a href="kod.html">Kod Python</a>
+        <a href="przyklady.html">Galeria i zastosowania</a>
+      </nav>
+      <p class="sidebar-note">
+        Galeria zawiera sześć rysunków inspirowanych rysunkami typu spirograf.
+      </p>
+    </aside>
+
+    <main class="content">
+      <section class="hero">
+        <p class="eyebrow">Galeria</p>
+        <h2>Rysunki hipocykloid</h2>
+        <p class="lead">
+          Poniżej znajduje się galeria sześciu rysunków hipocykloid oraz krótkie omówienie ich zastosowań.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Galeria</h2>
+        <div class="gallery-grid">
+          <article class="gallery-item">
+            <svg class="gallery-svg" viewBox="-170 -170 340 340" data-hypocycloid-k="4" data-stroke-class="gallery-line"></svg>
+            <p>Astroida, czyli przypadek \(R=4r\).</p>
+          </article>
+          <article class="gallery-item">
+            <svg class="gallery-svg" viewBox="-170 -170 340 340" data-hypocycloid-k="3" data-stroke-class="gallery-line gold"></svg>
+            <p>Deltoida dla \(R=3r\).</p>
+          </article>
+          <article class="gallery-item">
+            <svg class="gallery-svg" viewBox="-170 -170 340 340" data-hypocycloid-k="5" data-stroke-class="gallery-line"></svg>
+            <p>Pięcioostrzowa hipocykloida dla \(R=5r\).</p>
+          </article>
+          <article class="gallery-item">
+            <svg class="gallery-svg" viewBox="-170 -170 340 340" data-hypocycloid-k="6" data-stroke-class="gallery-line gold"></svg>
+            <p>Sześć ostrzy i wyraźna symetria obrotowa.</p>
+          </article>
+          <article class="gallery-item">
+            <svg class="gallery-svg" viewBox="-170 -170 340 340" data-hypocycloid-k="7" data-stroke-class="gallery-line"></svg>
+            <p>Siedmioostrzowy wariant o gęstszym rysunku.</p>
+          </article>
+          <article class="gallery-item">
+            <svg class="gallery-svg" viewBox="-170 -170 340 340" data-hypocycloid-k="8" data-stroke-class="gallery-line gold"></svg>
+            <p>Ośmioostrzowa rozeta inspirowana spirografem.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="card grid-two">
+        <div>
+          <h2>Przykłady klasyczne</h2>
+          <p>Dla \(R=3r\) otrzymujemy deltoidę, a dla \(R=4r\) asteroidę.</p>
+          $$\begin{aligned}
+          x(t)&=3r\cos t+r\cos(3t),\\
+          y(t)&=3r\sin t-r\sin(3t)
+          \end{aligned}$$
+        </div>
+        <div class="note">
+          <h2>Symetria</h2>
+          <p>
+            Jeżeli \(\frac{R}{r}=n\), to hipocykloida ma symetrię obrotową rzędu \(n\).
+          </p>
+        </div>
+      </section>
+
+      <section class="card grid-three">
+        <div class="panel">
+          <h3>Mechanika</h3>
+          <p>Trajektorie punktów w przekładniach i mechanizmach tocznych.</p>
+        </div>
+        <div class="panel">
+          <h3>Grafika</h3>
+          <p>Tworzenie ornamentów, spirografów i kompozycji generatywnych.</p>
+        </div>
+        <div class="panel">
+          <h3>Edukacja</h3>
+          <p>Łączenie geometrii, analizy i programowania w jednym temacie.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-box">Projekt edukacyjny stworzony przez Gall Anonim z AI</div>
+  </footer>
+</body>
+</html>
+

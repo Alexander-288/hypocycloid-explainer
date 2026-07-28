@@ -1,0 +1,111 @@
+﻿<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hipocykloidy - Materiały i aplety</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.js"></script>
+  <script defer src="sketch.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Hipocykloidy</h1>
+  </header>
+
+  <div class="page-shell">
+    <aside class="sidebar">
+      <p class="sidebar-title">Menu</p>
+      <nav class="nav-links">
+        <a href="index.html">Strona główna</a>
+        <a href="czym-jest.html">Teoria</a>
+        <a href="interaktywnie.html">Materiały i aplety</a>
+        <a href="kod.html">Kod Python</a>
+        <a href="przyklady.html">Galeria i zastosowania</a>
+      </nav>
+      <p class="sidebar-note">
+        Ta podstrona skupia wszystkie materiały osadzane wewnątrz ramek i interaktywnych modułów.
+      </p>
+    </aside>
+
+    <main class="content">
+      <section class="hero">
+        <p class="eyebrow">Materiały</p>
+        <h2>Arkusz, p5.js, GeoGebra i film</h2>
+        <p class="lead">
+          W tej części znajdują się materiały zewnętrzne i interaktywne: arkusz kalkulacyjny,
+          skrypt OpenProcessing oparty o p5.js, aplet GeoGebry oraz film.
+        </p>
+      </section>
+
+      <section class="card grid-two grid-two-wide">
+        <div>
+          <h2>Arkusz kalkulacyjny</h2>
+          <div class="sheet-frame">
+            <iframe
+              src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTMLSIhP29mh-EqrrWGz-pG9ayHVb1y41W_skQ1njNOTKbGZgWAGIS0fJukYNDNNazj9ArFEG2N7tu1/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"
+              title="Google Sheets - Hipocykloida">
+            </iframe>
+          </div>
+        </div>
+        <div class="note">
+          <h2>Po co tabela</h2>
+          <p>
+            Arkusz pozwala obserwować kolejne wartości \((x(t), y(t))\) i łączyć wzory z danymi liczbowymi.
+          </p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Skrypt OpenProcessing / p5.js</h2>
+        <div id="p5-stage" class="applet-stage"></div>
+        <p class="caption">
+          Animacja rysuje kolejne hipocykloidy na podstawie równań parametrycznych.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Aplet GeoGebry</h2>
+        <div class="iframe-wrap">
+          <iframe
+            id="geogebra-applet"
+            src="https://www.geogebra.org/classic/ubzkft4x"
+            title="GeoGebra - Hipocykloida"
+            loading="lazy"
+            tabindex="-1"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </section>
+
+      <section class="card grid-two">
+        <div>
+          <h2>Film</h2>
+          <video class="video-player" controls preload="metadata">
+            <source src="film.mp4" type="video/mp4" />
+            Twoja przeglądarka nie obsługuje plików MP4.
+          </video>
+          <p class="caption">Nagranie filmu ze strony Inspiral Web.</p>
+        </div>
+        <div class="note">
+          <h2>Kontekst ruchu</h2>
+          <p>
+            Film dobrze uzupełnia aplet i symulację, bo pokazuje praktyczny efekt ruchu tocznego
+            zbliżony do spirografu.
+          </p>
+          $$k=\frac{R}{r}\quad\Rightarrow\quad \text{liczba ostrzy}=k \text{ dla } k\in\mathbb{N}$$
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-box">Projekt edukacyjny stworzony przez Gall Anonim z AI</div>
+  </footer>
+</body>
+</html>
+

@@ -1,0 +1,100 @@
+﻿<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hipocykloidy - Teoria</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Hipocykloidy</h1>
+  </header>
+
+  <div class="page-shell">
+    <aside class="sidebar">
+      <p class="sidebar-title">Menu</p>
+      <nav class="nav-links">
+        <a href="index.html">Strona główna</a>
+        <a href="czym-jest.html">Teoria</a>
+        <a href="interaktywnie.html">Materiały i aplety</a>
+        <a href="kod.html">Kod Python</a>
+        <a href="przyklady.html">Galeria i zastosowania</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <section class="hero">
+        <p class="eyebrow">Teoria</p>
+        <h2>Definicja i równania hipocykloidy</h2>
+        <p class="lead">
+          Hipocykloida powstaje jako tor punktu związanego z mniejszym kołem o promieniu \(r\),
+          które toczy się bez poślizgu po wewnętrznej stronie większego okręgu o promieniu \(R\).
+        </p>
+      </section>
+
+      <section class="card grid-two">
+        <div>
+          <h2>Warunek zamknięcia</h2>
+          <p>Krzywa zamyka się wtedy, gdy stosunek promieni jest wymierny:</p>
+          $$\frac{R}{r}\in\mathbb{Q}.$$
+          <p>Po skończonej liczbie obrotów punkt wraca wtedy do położenia początkowego.</p>
+        </div>
+        <div class="note">
+          <h2>Intuicja ruchu</h2>
+          <p>
+            Środek małego okręgu porusza się po okręgu o promieniu \(R-r\), a sam punkt wykonuje dodatkowy obrót
+            względem tego środka.
+          </p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Zależność kątów</h2>
+        <p>Z warunku toczenia bez poślizgu otrzymujemy:</p>
+        $$r\varphi=(R-r)t\quad\Rightarrow\quad \varphi=\frac{R-r}{r}t.$$
+      </section>
+
+      <section class="card">
+        <h2>Układ parametryczny</h2>
+        $$\begin{aligned}
+        x(t)&=(R-r)\cos t+r\cos\left(\frac{R-r}{r}t\right),\\
+        y(t)&=(R-r)\sin t-r\sin\left(\frac{R-r}{r}t\right).
+        \end{aligned}$$
+        <p>
+          Pierwsza część wzoru opisuje ruch środka małego okręgu, druga ruch punktu na tym okręgu.
+        </p>
+      </section>
+
+      <section class="card grid-two">
+        <div>
+          <h2>Pochodne</h2>
+          $$\begin{aligned}
+          x'(t)&=-(R-r)\sin t-(R-r)\sin\left(\frac{R-r}{r}t\right),\\
+          y'(t)&=(R-r)\cos t-(R-r)\cos\left(\frac{R-r}{r}t\right).
+          \end{aligned}$$
+        </div>
+        <div>
+          <h2>Długość łuku</h2>
+          $$L=\int_{t_0}^{t_1}\sqrt{(x'(t))^2+(y'(t))^2}\,dt.$$
+          <p>To wzór na długość krzywej zadanej parametrycznie.</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Pole obszaru</h2>
+        $$P=\frac{1}{2}\int_{t_0}^{t_1}\left(x(t)y'(t)-y(t)x'(t)\right)\,dt.$$
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-box">Projekt edukacyjny stworzony przez Gall Anonim z AI</div>
+  </footer>
+</body>
+</html>
+
